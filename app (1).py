@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 # Load trained model
-model = joblib.load("/content/credit_risk_model.pkl")
+model = joblib.load("credit_risk_model.pkl")
 
 # Page settings
 st.set_page_config(
