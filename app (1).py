@@ -1,10 +1,24 @@
-
-import streamlit as st
-import pandas as pd
+import os
+import gdown
 import joblib
+import streamlit as st
 
-# Load trained model
-model = joblib.load("credit_risk_model.pkl")
+MODEL_PATH = "credit_risk_model.pkl"
+FILE_ID = "1dnHxLQyPFTAcIxuuPdALpm__3LWVvRR7"
+
+@st.cache_resource
+def load_model():
+
+    if not os.path.exists(MODEL_PATH):
+        gdown.download(
+            id=FILE_ID,
+            output=MODEL_PATH,
+            quiet=False
+        )
+
+    return joblib.load(MODEL_PATH)
+
+model = load_model()
 
 # Page settings
 st.set_page_config(
