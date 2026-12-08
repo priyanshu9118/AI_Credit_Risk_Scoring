@@ -29,7 +29,7 @@ st.set_page_config(
 
 # Dashboard heading
 st.title("💳 AI Credit Risk Scoring System")
-st.subheader("Developed by Priyanshu Raj Tiwari")
+st.subheader("Developed by Priyanshu Raj Tiwari, Dhruv Singh, Shivam Dhar Dubey")
 
 st.write(
     "Enter applicant information to estimate loan default risk."
