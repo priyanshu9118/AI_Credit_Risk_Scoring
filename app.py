@@ -51,7 +51,7 @@ div.stButton > button {
 # MODEL LOADING
 # ==========================================
 
-MODEL_PATH = "credit_risk_model.pkl"
+MODEL_PATH = "credit_risk_scoring.pkl"
 
 @st.cache_resource
 def load_model():
